@@ -121,7 +121,7 @@ The application allows users to:
 
 ## 👨‍💻 Developer
 
-**Sunil Kumar**
+** DUMMU NAISHA**
 
 B.Tech – Computer Science & Engineering (AI & ML)
 
